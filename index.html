@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phil Oliva · Off the Clock</title>
+<style>
+body{margin:0;display:grid;place-items:center;min-height:100svh;background:#f6f5ff;color:#211947;font:18px/1.45 system-ui,sans-serif}
+main{width:min(92vw,720px);margin:28px auto}h1{font-size:clamp(25px,5vw,40px);letter-spacing:-.045em;margin:0 0 14px}img{width:100%;display:block;border-radius:18px}button{font:inherit;font-size:15px;margin-top:14px;border:2px solid #211947;border-radius:30px;padding:6px 18px;background:transparent;color:inherit;cursor:pointer}small{font-size:14px;color:#595575}
+</style>
+<main><h1>Phil Oliva · Off the Clock</h1>
+<img src="phil.gif" width="720" style="height:auto" alt="Phil plays chess, cheers at youth hockey, narrowly misses a hole-in-one and bluffs with seven-two. His family says he drives too slowly. His software deployments are much faster.">
+<button type="button" onclick="let pic=document.querySelector('img');let src=pic.src;pic.removeAttribute('src');requestAnimationFrame(()=>pic.src=src)">Replay</button>
+<p><small>I used AI to help write and animate this introduction.</small></p></main></html>
